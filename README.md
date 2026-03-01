@@ -15,7 +15,7 @@ Or double-click:
 
 ## Layout
 
-`tool_mux` now loads tools from the filesystem instead of config-based directory entries:
+`tool_mux` loads tools from the filesystem:
 
 - `tool_mux` (this repo) is always the first row and cannot be deleted.
 - `tools\` contains one folder per tool; each folder name becomes the tool name in the grid.
